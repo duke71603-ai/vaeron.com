@@ -1,0 +1,6 @@
+{
+  "name": "VÆRON",
+  "description": "Wear the quiet. Luxury streetwear and artisanal craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
